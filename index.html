@@ -38,6 +38,18 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <style id="ms-ajuste-layout">#root section:has(h1){min-height:100vh!important;min-height:100svh!important;height:auto!important;box-sizing:border-box!important}
+
+#root section:has(h1)>div.container{padding-top:2vh!important;padding-bottom:2vh!important}
+#root section:has(h1) div.max-w-4xl{padding:clamp(14px,4vh,64px) clamp(14px,4vw,64px)!important}
+#root section:has(h1) h1{font-size:clamp(1.6rem,6.5vh,3.75rem)!important;line-height:1.1!important;margin-bottom:1.8vh!important}
+#root section:has(h1) h2{font-size:clamp(1rem,3.4vh,2.25rem)!important;line-height:1.25!important;margin-bottom:2vh!important}
+#root section:has(h1) h2+p{font-size:clamp(.82rem,2.2vh,1.25rem)!important;line-height:1.45!important;margin-bottom:3vh!important}
+#root section:has(h1) div.mt-16{margin-top:3vh!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+#root section:has(h1) div.mt-16>div>div:first-child{font-size:clamp(1.3rem,4vh,2.25rem)!important;line-height:1.2!important;margin-bottom:0!important}
+#root section:has(h1) div.mt-16>div>div:last-child{font-size:clamp(.72rem,1.9vh,1rem)!important;line-height:1.25!important}
+@media (max-width:639px){#root section:has(h1) h2~div.flex{gap:8px!important}#root section:has(h1) h2~div.flex>a{height:42px!important;font-size:15px!important}}
+</style>
   </head>
 
   <body>
